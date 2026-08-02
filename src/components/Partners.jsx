@@ -109,7 +109,7 @@ export default function Partners({ setActivePage, lang }) {
               {t.pExampleTitle}
             </h3>
             <p className="text-zinc-400 text-sm md:text-base leading-relaxed">
-              {t.pExampleDesc} <span className="text-white font-medium px-2 py-1 bg-zinc-800 rounded-md border border-zinc-700 mx-1">{t.pExamplePrice}</span>.
+              {t.pExampleDesc} <span className="text-white font-medium px-2 py-1 bg-zinc-800 rounded-md border border-zinc-700 mx-1 whitespace-nowrap">{t.pExamplePrice}</span>.
             </p>
           </div>
 
